@@ -134,6 +134,20 @@ Through this project, I gained hands-on experience with:
 - Debugging RTL simulation issues.
 - Developing self-checking testbenches and verifying integrated hardware.
 
+## RTL Waveform Analysis
+
+- Performed waveform-based functional verification using EPWave to analyze instruction decoding, FSM transitions, accumulator updates, program counter progression, and processor halt behavior.
+
+<img width="1832" height="231" alt="image" src="https://github.com/user-attachments/assets/4861f4e3-9df4-499e-b86d-97b6c89ec6fc" />
+
+Simulation Results:
+
+- Successfully executed LDI, ADD, SUB, and HLT instructions.
+- Verified accumulator progression: 0 → 5 → 8 → 6.
+- Observed EXECUTE and WRITEBACK state transitions.
+- Confirmed program counter progression and halt behavior.
+- Validated the expected final accumulator value of 6.
+
 ## Future Improvements
 
 The next planned development milestone is upgrading the current 8-bit CPU architecture to a 32-bit data path.
